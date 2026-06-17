@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Vazirmatn:wght@300;400;500;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-gold-50: #fdfaf2;
+  --color-gold-100: #faf1d9;
+  --color-gold-200: #f2dfae;
+  --color-gold-300: #e6c57e;
+  --color-gold-400: #d4a34b;
+  --color-gold-500: #c28732;
+  --color-gold-600: #a36925;
+  --color-gold-700: #84501d;
+  --color-gold-800: #663a17;
+  --color-gold-900: #4a2811;
+  --color-gold-950: #2d1607;
+  
+  --color-luxury-950: #080808;
+  --color-luxury-900: #101010;
+  --color-luxury-850: #181818;
+  --color-luxury-800: #202020;
+  --color-luxury-700: #2b2b2b;
+  --color-luxury-600: #3a3a3a;
+  --color-luxury-500: #555555;
+  --color-luxury-400: #7d7d7d;
+  --color-luxury-300: #a6a6a6;
+  --color-luxury-200: #d1d1d1;
+  --color-luxury-100: #ececec;
+  --color-luxury-50: #f5f5f5;
+  
+  --animate-loading-bar: loadingBar 2s infinite linear;
+}
+
+@keyframes loadingBar {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+body {
+  background-color: #080808;
+  color: #ececec;
+  font-family: "Vazirmatn", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+/* Custom gorgeous scrollbar for premium touch */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #101010;
+}
+::-webkit-scrollbar-thumb {
+  background: #cca351;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b08236;
+}

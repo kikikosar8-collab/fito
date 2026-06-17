@@ -1,0 +1,6 @@
+{
+  "name": "سیستم پرو مجازی لباس هوشمند",
+  "description": "پرو مجازی لباس با هوش مصنوعی و تحلیل اندازه‌گیری‌های اختصاصی بدن مشتری بر اساس جدول سایزبندی لباسها به همراه مشاوره استایل شخصی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
